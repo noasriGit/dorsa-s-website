@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { navLinks, services, site } from '@/lib/content';
+import { appProgram, navLinks, services, site } from '@/lib/content';
 import { Logo } from '../brand/Logo';
 import { Arrow } from '../ui/Button';
 
@@ -53,6 +53,15 @@ export default function Footer() {
                     </Link>
                   </li>
                 ))}
+                <li>
+                  <a href={appProgram.href} target="_blank" rel="noopener noreferrer" className="group block">
+                    <span className="block text-[0.95rem] text-white/75 transition-colors group-hover:text-white">
+                      {appProgram.name}
+                      <span className="sr-only"> (opens in a new tab)</span>
+                    </span>
+                    <span className="mt-1 block text-sm text-white/40">{appProgram.location}</span>
+                  </a>
+                </li>
               </ul>
             </div>
             <div>

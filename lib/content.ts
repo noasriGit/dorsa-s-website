@@ -15,6 +15,7 @@ export const site = {
 
 export const navLinks = [
   { label: 'Training', href: '/#services' },
+  { label: 'Program', href: '/#program' },
   { label: 'Results', href: '/#transformations' },
   { label: 'About', href: '/#about' },
   { label: 'Reviews', href: '/#reviews' },
@@ -29,6 +30,11 @@ export const hero = {
     'In-person training in Tysons Corner, VA and live virtual 1:1 training, built around your goals, your lifestyle, and long-term success.',
   primaryCta: 'Apply for Coaching',
   secondaryCta: 'View Pricing',
+  announcement: {
+    badge: 'New',
+    label: 'The Lean + Defined Program, now in the app',
+    href: '/#program',
+  },
   imageAlt: 'Dorsa, personal trainer, holding a low lunge in black training wear in the studio',
   highlights: [
     { label: 'In-Person', value: 'Tysons Corner, VA' },
@@ -113,6 +119,40 @@ export const services = [
     applyHref: '/#apply?interest=virtual',
   },
 ] as const;
+
+// Dorsa's self-guided program, sold as a monthly subscription on Everfit.
+// Visitors sign up there directly (no coaching application).
+export const appProgram = {
+  eyebrow: 'App Program',
+  title: 'The Lean + Defined',
+  titleAccent: 'Program.',
+  name: 'Lean + Defined Program',
+  location: 'In the app · On your schedule',
+  intro:
+    'A structured online workout split that combines strength training and endurance, so you can stay consistent and build real, lasting results on your own schedule.',
+  splitTitle: 'The weekly split',
+  split: [
+    'Full glute day',
+    'Upper body + cardio',
+    'Quads + glutes',
+    'Core + cardio',
+    'Full body + cardio',
+  ],
+  body: "For anyone tired of starting over every Monday and ready for a plan that brings structure, consistency, and real results. You'll build strength, transform your body, and develop habits that actually last.",
+  trial: '7-day trial',
+  price: '$21.99',
+  unit: '/ month',
+  includes: [
+    '6-week training cycles, updated every 6 weeks',
+    'Full gym and at-home versions (dumbbells only)',
+    'Nutrition / macro, supplement, and fat loss guides',
+    'A supportive community working toward the same goals',
+    'All fitness levels welcome',
+  ],
+  cta: 'Start 7-Day Trial',
+  note: 'Sign up directly on Everfit. No coaching application needed.',
+  href: 'https://coach.everfit.io/package/AG591522',
+} as const;
 
 export const transformations = {
   eyebrow: 'Client Results',
@@ -251,6 +291,13 @@ export const faq = {
       question: 'What is your pricing like?',
       paragraphs: [
         'In-person training in Tysons Corner, VA is $140/hr for 1:1, $90/person for partner training, and $50/person for semi-private training (3-4 people). Virtual 1:1 training is $65 for 30 minutes or $95 for 45 minutes. All training has a 2x/week minimum, and sessions are billed based on how many you train each month.',
+      ],
+    },
+    {
+      question: 'Is there a program I can follow on my own?',
+      paragraphs: [
+        "Yes. The Lean + Defined Program is Dorsa's structured workout program in the app: a weekly split of strength training and cardio, updated every 6 weeks, with a full gym version and an at-home version that only needs dumbbells.",
+        `It's ${appProgram.price}/month with a ${appProgram.trial}, and you can sign up directly on Everfit, with no coaching application needed.`,
       ],
     },
     {

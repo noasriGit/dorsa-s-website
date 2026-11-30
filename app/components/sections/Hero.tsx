@@ -1,7 +1,8 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import { hero } from '@/lib/content';
 import { photos } from '@/lib/photos';
-import Button from '../ui/Button';
+import Button, { Arrow } from '../ui/Button';
 import { introDelay } from '../ui/motion';
 
 export default function Hero() {
@@ -34,7 +35,9 @@ export default function Hero() {
 
         {/* Copy */}
         <div className="relative z-10 flex flex-col lg:order-1 lg:col-span-7">
-          <div className="-mt-10 flex flex-1 flex-col justify-center px-[var(--gutter)] pb-14 sm:mt-0 lg:py-20 lg:pl-[calc(max(0px,(100cqw-90rem)/2)+var(--gutter))] lg:pr-14 xl:pr-24">
+          {/* lg:py-12 (not more) leaves room for the "New" link: at 1440x900 the copy still
+              fits above the highlights row, which sits on the bottom edge of the screen. */}
+          <div className="-mt-10 flex flex-1 flex-col justify-center px-[var(--gutter)] pb-14 sm:mt-0 lg:py-12 lg:pl-[calc(max(0px,(100cqw-90rem)/2)+var(--gutter))] lg:pr-14 xl:pr-24">
             {/* Desktop only: on phones the photo stays clear of text (location is in the row below). */}
             <p className="eyebrow intro-rise hidden lg:inline-flex" style={introDelay(150)}>
               {hero.eyebrow}
@@ -70,6 +73,22 @@ export default function Hero() {
                 {hero.secondaryCta}
               </Button>
             </div>
+
+            {/* Points to the app program section; drop it once the launch is no longer news. */}
+            <Link
+              href={hero.announcement.href}
+              className="intro-rise group/new mt-8 inline-flex items-center gap-3 self-start text-white/70 transition-colors hover:text-white"
+              style={introDelay(720)}
+            >
+              <span className="label shrink-0 bg-white px-2 py-1.5 text-[0.6rem] tracking-[0.2em] text-ink">
+                {hero.announcement.badge}
+              </span>
+              {/* Arrow inside the text so it trails the last word when phones wrap the line. */}
+              <span className="text-balance text-[0.9rem] leading-snug">
+                {hero.announcement.label}
+                <Arrow className="ml-3 inline-block align-middle transition-transform duration-500 ease-[var(--ease-out-expo)] group-hover/new:translate-x-1" />
+              </span>
+            </Link>
           </div>
 
           <dl

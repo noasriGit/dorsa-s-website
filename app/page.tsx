@@ -1,4 +1,5 @@
 import About from './components/sections/About';
+import AppProgram from './components/sections/AppProgram';
 import Approach from './components/sections/Approach';
 import CoachingApplication from './components/sections/CoachingApplication';
 import CoachingFit from './components/sections/CoachingFit';
@@ -19,6 +20,7 @@ export default function Home() {
         <Marquee />
         <Approach />
         <Services />
+        <AppProgram />
         <Transformations />
         <About />
         <Reviews />

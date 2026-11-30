@@ -10,7 +10,7 @@ export default function CoachingFit() {
       <div className="shell grid gap-14 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-7 lg:pr-8">
           <p className="eyebrow" data-reveal>
-            <span className="tabular-nums">06</span>
+            <span className="tabular-nums">07</span>
             <span aria-hidden className="opacity-40">
               /
             </span>

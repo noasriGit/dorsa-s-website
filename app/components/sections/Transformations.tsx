@@ -47,7 +47,7 @@ export default function Transformations() {
     <section id="transformations" aria-labelledby="results-title" className="section">
       <div className="shell">
         <SectionHeader
-          index="03"
+          index="04"
           eyebrow={transformations.eyebrow}
           title={
             <span id="results-title">

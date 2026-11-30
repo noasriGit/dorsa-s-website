@@ -15,7 +15,7 @@ export default function FAQ() {
         <div className="lg:col-span-4">
           <div className="lg:sticky lg:top-[calc(var(--nav-h)+3rem)]">
             <p className="eyebrow" data-reveal>
-              <span className="tabular-nums">08</span>
+              <span className="tabular-nums">09</span>
               <span aria-hidden className="opacity-40">
                 /
               </span>

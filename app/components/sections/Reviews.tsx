@@ -12,7 +12,7 @@ export default function Reviews() {
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
             <p className="eyebrow" data-reveal>
-              <span className="tabular-nums">05</span>
+              <span className="tabular-nums">06</span>
               <span aria-hidden className="opacity-40">
                 /
               </span>

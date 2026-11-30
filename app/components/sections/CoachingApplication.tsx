@@ -9,7 +9,7 @@ export default function CoachingApplication() {
         <div className="lg:col-span-5 lg:pr-10">
           <div className="lg:sticky lg:top-[calc(var(--nav-h)+3rem)]">
             <p className="eyebrow" data-reveal>
-              <span className="tabular-nums">07</span>
+              <span className="tabular-nums">08</span>
               <span aria-hidden className="opacity-40">
                 /
               </span>

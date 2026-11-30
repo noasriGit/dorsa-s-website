@@ -44,7 +44,7 @@ export default function About() {
         {/* Story */}
         <div className="flex flex-col justify-center pt-6 lg:col-span-6 lg:pt-0">
           <p className="eyebrow" data-reveal>
-            <span className="tabular-nums">04</span>
+            <span className="tabular-nums">05</span>
             <span aria-hidden className="opacity-40">
               /
             </span>
