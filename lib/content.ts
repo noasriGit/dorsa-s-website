@@ -88,7 +88,7 @@ export const services = [
     tiers: [
       { name: '1:1 Training', detail: 'Private session', price: '$140', unit: '/ hour' },
       { name: 'Partner Training', detail: 'Train with a partner', price: '$90', unit: '/ person' },
-      { name: 'Semi-Private', detail: 'Groups of 3–4', price: '$45', unit: '/ person' },
+      { name: 'Semi-Private', detail: 'Groups of 3–4', price: '$50', unit: '/ person' },
     ],
     minimum: '2x / week minimum',
     description:
@@ -218,7 +218,7 @@ export const application = {
     'Something went wrong while submitting your application. Please try again, or email Dorsa directly at',
   pricingAcknowledgement: {
     'in-person':
-      'In-person training in Tysons Corner, VA is $140/hr for 1:1, $90/person for partner training, or $45/person for semi-private training (3-4 people), with a 2x/week minimum. Please continue only if this works for your budget, schedule, and location.',
+      'In-person training in Tysons Corner, VA is $140/hr for 1:1, $90/person for partner training, or $50/person for semi-private training (3-4 people), with a 2x/week minimum. Please continue only if this works for your budget, schedule, and location.',
     virtual:
       'Virtual 1:1 training is $65 for a 30-minute session or $95 for a 45-minute session, with a 2x/week minimum. Please continue only if this works for your budget and schedule.',
   },
@@ -250,7 +250,7 @@ export const faq = {
     {
       question: 'What is your pricing like?',
       paragraphs: [
-        'In-person training in Tysons Corner, VA is $140/hr for 1:1, $90/person for partner training, and $45/person for semi-private training (3-4 people). Virtual 1:1 training is $65 for 30 minutes or $95 for 45 minutes. All training has a 2x/week minimum, and sessions are billed based on how many you train each month.',
+        'In-person training in Tysons Corner, VA is $140/hr for 1:1, $90/person for partner training, and $50/person for semi-private training (3-4 people). Virtual 1:1 training is $65 for 30 minutes or $95 for 45 minutes. All training has a 2x/week minimum, and sessions are billed based on how many you train each month.',
       ],
     },
     {
