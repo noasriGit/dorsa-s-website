@@ -94,11 +94,10 @@ export const services = [
     tiers: [
       { name: '1:1 Training', detail: 'Private session', price: '$140', unit: '/ hour' },
       { name: 'Partner Training', detail: 'Train with a partner', price: '$90', unit: '/ person' },
-      { name: 'Semi-Private', detail: 'Groups of 3–4', price: '$50', unit: '/ person' },
     ],
     minimum: '2x / week minimum',
     description:
-      'Premium in-person training with form correction, accountability, structured workouts, and direct coaching support. Train 1:1, with a partner, or in a semi-private group. Best for clients who want hands-on guidance.',
+      'Premium in-person training with form correction, accountability, structured workouts, and direct coaching support. Train 1:1 or with a partner. Best for clients who want hands-on guidance.',
     note: 'Nutrition counseling is not included with in-person sessions.',
     cta: 'Apply for In-Person',
     applyHref: '/#apply?interest=in-person',
@@ -258,7 +257,7 @@ export const application = {
     'Something went wrong while submitting your application. Please try again, or email Dorsa directly at',
   pricingAcknowledgement: {
     'in-person':
-      'In-person training in Tysons Corner, VA is $140/hr for 1:1, $90/person for partner training, or $50/person for semi-private training (3-4 people), with a 2x/week minimum. Please continue only if this works for your budget, schedule, and location.',
+      'In-person training in Tysons Corner, VA is $140/hr for 1:1 or $90/person for partner training, with a 2x/week minimum. Please continue only if this works for your budget, schedule, and location.',
     virtual:
       'Virtual 1:1 training is $65 for a 30-minute session or $95 for a 45-minute session, with a 2x/week minimum. Please continue only if this works for your budget and schedule.',
   },
@@ -277,7 +276,7 @@ export const faq = {
     {
       question: 'What is the difference between in-person and virtual training?',
       paragraphs: [
-        'In-person training is in Tysons Corner, VA, and you can train 1:1, with a partner, or in a semi-private group of 3-4 people. Virtual training is 1:1 and happens live from wherever you are, in 30 or 45-minute sessions.',
+        'In-person training is in Tysons Corner, VA, and you can train 1:1 or with a partner. Virtual training is 1:1 and happens live from wherever you are, in 30 or 45-minute sessions.',
         "Both are fully customized to your goals, with a 2x/week minimum. They're great for accountability and sticking to a program. Workouts outside of training days, and nutrition counseling, are not included.",
       ],
     },
@@ -290,7 +289,7 @@ export const faq = {
     {
       question: 'What is your pricing like?',
       paragraphs: [
-        'In-person training in Tysons Corner, VA is $140/hr for 1:1, $90/person for partner training, and $50/person for semi-private training (3-4 people). Virtual 1:1 training is $65 for 30 minutes or $95 for 45 minutes. All training has a 2x/week minimum, and sessions are billed based on how many you train each month.',
+        'In-person training in Tysons Corner, VA is $140/hr for 1:1 and $90/person for partner training. Virtual 1:1 training is $65 for 30 minutes or $95 for 45 minutes. All training has a 2x/week minimum, and sessions are billed based on how many you train each month.',
       ],
     },
     {
